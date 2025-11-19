@@ -6,8 +6,8 @@ A simple Laravel application for managing personal tasks.
 
 1. Clone the repository:
    ```
-   git clone https://github.com/lamadirbi/personal-todolist.git
-   cd personal-todolist
+   git clone https://github.com/lamadirbi/todo-list.git 
+   cd todo-list
    ```
 
 2. Install PHP dependencies:
